@@ -79,5 +79,4 @@ npm run dev
 
 ---
 
-*Designed for Financial Clarity by the FinanceOS Engineering Team.*
-"# Finance-Dashboard" 
+*Designed for Financial Clarity *
