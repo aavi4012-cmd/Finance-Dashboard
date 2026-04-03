@@ -1,6 +1,6 @@
 # 💎 FinanceOS: Premium Fintech Dashboard
 
-A high-performance, **Apple-inspired** finance analytics environment built for executive-level clarity. This project utilizes a cutting-edge stack including **React 19**, **Vite 8**, **Tailwind CSS v4**, and **Framer Motion**.
+A high-performance, finance analytics environment built for executive-level clarity. This project utilizes a cutting-edge stack including **React 19**, **Vite 8**, **Tailwind CSS v4**, and **Framer Motion**.
 
 ---
 
